@@ -1,0 +1,11 @@
+body {
+    background-color:bisque;
+    font-family: "Lobster", sans-serif;
+}
+
+nav {
+    background-color: burlywood;
+    text-align: center;
+    font-size: 30px;
+    word-spacing: 20px;
+}
